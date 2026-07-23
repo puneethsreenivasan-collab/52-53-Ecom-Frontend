@@ -1,0 +1,144 @@
+/* Navbar */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    width: 100%;
+    height: 70px;
+    background: #111;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+}
+
+/* 20% */
+.nav-logo{
+    flex: 2;
+    color: #fff;
+    display: flex;
+    align-items: center;
+}
+
+.nav-logo h2{
+    font-size: 28px;
+}
+
+/* 40% */
+.nav-links{
+    flex: 4;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.nav-links a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover{
+    color: crimson;
+}
+
+/* 20% */
+.nav-search{
+    flex: 2;
+    display: flex;
+    justify-content: center;
+}
+
+.nav-search input{
+    width: 100%;
+    max-width: 220px;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+}
+
+/* 20% */
+.nav-btn{
+    flex: 2;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.nav-btn button{
+    padding: 8px 18px;
+    border: none;
+    border-radius: 5px;
+    background: crimson;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav-btn button:hover{
+    background: #b3002d;
+}
+
+
+/* Tablet */
+@media (max-width: 768px){
+
+    .navbar{
+        flex-wrap: wrap;
+        height: auto;
+        padding: 15px;
+    }
+
+    .nav-logo,
+    .nav-links,
+    .nav-search,
+    .nav-btn{
+        flex: 100%;
+        justify-content: center;
+        margin: 10px 0;
+    }
+
+    .nav-links{
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-search input{
+        max-width: 100%;
+    }
+
+    .nav-btn{
+        justify-content: center;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px){
+
+    .nav-logo h2{
+        font-size: 22px;
+    }
+
+    .nav-links{
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .nav-links a{
+        font-size: 16px;
+    }
+
+    .nav-btn{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .nav-btn button{
+        width: 180px;
+    }
+}

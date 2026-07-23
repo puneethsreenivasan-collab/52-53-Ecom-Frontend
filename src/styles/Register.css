@@ -1,0 +1,126 @@
+.register-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #111827, #374151);
+}
+
+.register-form {
+  width: 420px;
+  padding: 35px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.register-form h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.register-form input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.register-form button {
+  width: 100%;
+  padding: 12px;
+  background: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.register-form button:hover {
+  background: #15803d;
+}
+
+.register-form p {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.register-form a {
+  color: #16a34a;
+  text-decoration: none;
+}
+
+.gender-section{
+    margin: 15px 0;
+}
+
+.gender-title{
+    display:block;
+    font-size:16px;
+    font-weight:600;
+    margin-bottom:10px;
+    color:#333;
+}
+
+.gender-options{
+    display:flex;
+    justify-content:space-between;
+    gap:10px;
+}
+
+.gender-btn{
+    flex:1;
+}
+
+.gender-btn input{
+    display:none;
+}
+
+.gender-btn span{
+    display:block;
+    text-align:center;
+    padding:10px;
+    border:2px solid #ccc;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+    font-weight:500;
+}
+
+.gender-btn span:hover{
+    border-color:#ff4d4d;
+}
+
+.gender-btn input:checked + span{
+    background:#ff4d4d;
+    color:white;
+    border-color:#ff4d4d;
+}
+
+.dob-section{
+    margin:15px 0;
+}
+
+.dob-title{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+    color:#333;
+}
+
+.dob-section input{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+    outline:none;
+    transition:0.3s;
+}
+
+.dob-section input:focus{
+    border-color:#ff4d4d;
+    box-shadow:0 0 5px rgba(255,77,77,0.4);
+}
